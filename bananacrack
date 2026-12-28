@@ -1416,7 +1416,7 @@ Recent output, oldest first (last 60 lines, E=error W=warn):
             local getService3 = game.GetService
             local value5 = game.GetService(value4, "TweenService")
             local placeId = game.PlaceId
-            local request2 = syn.request or http_request
+            local request2 = (syn and syn.request) or http_request
             if game.CoreGui:FindFirstChild("SB_UI") then
                 game.CoreGui.SB_UI:Destroy()
             end
@@ -65342,9 +65342,9 @@ return ebgzqifrwa, lebidlyjyf
                                             end
                                         end
                                         Runtime.genv2 = getgenv()
-                                        Runtime.request = syn.request
+                                        Runtime.request = syn and syn.request
                                         Runtime.numberValue11 = 3656323455
-                                        if not syn.request then
+                                        if not (syn and syn.request) then
                                             do
                                                 local condition = identifyexecutor() ~= "Fluxus"
                                                 Runtime.value52 = condition
@@ -67183,7 +67183,11 @@ return ebgzqifrwa, lebidlyjyf
                                             data.Desc = nil
                                             Runtime.value200, Runtime.value201, Runtime.value202, Runtime.value203, Runtime.value204, Runtime.value205 = data, value, value2, value3, value4, value5
                                         end
-                                        return Runtime.localPlayer3()
+                                        getgenv().__BF_PROGRESS_DONE = 100
+                                        getgenv().__BF_LOADED = true
+                                        getgenv().__BF_RESULT = true
+                                        pcall(function() if getgenv().__BF_PROGRESS_CLOSE then getgenv().__BF_PROGRESS_CLOSE() end end)
+                                        return
                                     end
                                     Runtime.value777 = tostring
                                     Runtime.statusCode = Runtime.verificationResponse.StatusCode
@@ -67517,9 +67521,9 @@ return ebgzqifrwa, lebidlyjyf
                                             end
                                         end
                                         Runtime.genv2 = getgenv()
-                                        Runtime.request = syn.request
+                                        Runtime.request = syn and syn.request
                                         Runtime.numberValue11 = 3656323455
-                                        if not syn.request then
+                                        if not (syn and syn.request) then
                                             do
                                                 local condition = identifyexecutor() ~= "Fluxus"
                                                 Runtime.value236 = condition
@@ -69358,7 +69362,11 @@ return ebgzqifrwa, lebidlyjyf
                                             data.Desc = nil
                                             Runtime.value384, Runtime.value385, Runtime.value386, Runtime.value387, Runtime.value388, Runtime.value389 = data, value, value2, value3, value4, value5
                                         end
-                                        return Runtime.localPlayer3()
+                                        getgenv().__BF_PROGRESS_DONE = 100
+                                        getgenv().__BF_LOADED = true
+                                        getgenv().__BF_RESULT = true
+                                        pcall(function() if getgenv().__BF_PROGRESS_CLOSE then getgenv().__BF_PROGRESS_CLOSE() end end)
+                                        return
                                     end
                                     Runtime.value777 = tostring
                                     Runtime.statusCode = Runtime.verificationResponse.StatusCode
@@ -69692,9 +69700,9 @@ return ebgzqifrwa, lebidlyjyf
                                         end
                                     end
                                     Runtime.genv2 = getgenv()
-                                    Runtime.request = syn.request
+                                    Runtime.request = syn and syn.request
                                     Runtime.numberValue11 = 3656323455
-                                    if not syn.request then
+                                    if not (syn and syn.request) then
                                         do
                                             local condition = identifyexecutor() ~= "Fluxus"
                                             Runtime.value420 = condition
@@ -71524,7 +71532,11 @@ return ebgzqifrwa, lebidlyjyf
                                         data.Desc = nil
                                         Runtime.value568, Runtime.value569, Runtime.value570, Runtime.value571, Runtime.value572, Runtime.value573 = data, value, value2, value3, value4, value5
                                     end
-                                    return Runtime.localPlayer3()
+                                    getgenv().__BF_PROGRESS_DONE = 100
+                                    getgenv().__BF_LOADED = true
+                                    getgenv().__BF_RESULT = true
+                                    pcall(function() if getgenv().__BF_PROGRESS_CLOSE then getgenv().__BF_PROGRESS_CLOSE() end end)
+                                    return
                                 end
                                 Runtime.value777 = tostring
                                 Runtime.statusCode = Runtime.verificationResponse.StatusCode
@@ -71854,9 +71866,9 @@ return ebgzqifrwa, lebidlyjyf
                                         end
                                     end
                                     Runtime.genv2 = getgenv()
-                                    Runtime.request = syn.request
+                                    Runtime.request = syn and syn.request
                                     Runtime.numberValue11 = 3656323455
-                                    if not syn.request then
+                                    if not (syn and syn.request) then
                                         do
                                             local condition = identifyexecutor() ~= "Fluxus"
                                             Runtime.value608 = condition
@@ -73686,7 +73698,11 @@ return ebgzqifrwa, lebidlyjyf
                                         data.Desc = nil
                                         Runtime.value770, Runtime.value771, Runtime.value772, Runtime.value773, Runtime.value774, Runtime.value775 = data, value, value2, value3, value4, value5
                                     end
-                                    return Runtime.localPlayer3()
+                                    getgenv().__BF_PROGRESS_DONE = 100
+                                    getgenv().__BF_LOADED = true
+                                    getgenv().__BF_RESULT = true
+                                    pcall(function() if getgenv().__BF_PROGRESS_CLOSE then getgenv().__BF_PROGRESS_CLOSE() end end)
+                                    return
                                 end
                                 Runtime.value777 = tostring
                                 Runtime.statusCode = Runtime.verificationResponse.StatusCode
